@@ -1,24 +1,17 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "General information for statistics students",
+    "objectID": "calculator.html",
+    "href": "calculator.html",
+    "title": "Calculators during exams at SU",
     "section": "",
-    "text": "This page collects general information for students at the Department of Statistics, Stockholm University.\n\nGeneral\n\nCalculators in the exam rooms\nA collection of some datasets used in our courses\n\n\n\nMaster’s program in Data Science, Statistic and Decision Analysis\n\nMaster thesis process"
+    "text": "The only permitted calculators are those provided in the exam rooms. Modern calculators can have internet access and AI features, so personal calculators are no longer allowed.\n\nThe exam rooms provide the Sagitta scientific calculator.\n\n\n\n\n\n\n\nClick the image for a larger version.\n\n\n\nHow to change the decimal notation.\nHow to compute powers of the number e, for example \\(e^3\\).\nAll of the above as a single PDF, handy for printing.\nHere is a complete manual, for the truly curious."
   },
   {
-    "objectID": "sv/calculator.html",
-    "href": "sv/calculator.html",
-    "title": "Miniräknare vid tentamen på SU",
+    "objectID": "booklet.html",
+    "href": "booklet.html",
+    "title": "Booklet for statistics students",
     "section": "",
-    "text": "De enda tillåtna miniräknarna är de som finns i tentasalarna. Moderna miniräknare kan ha internetuppkoppling och AI-funktioner, så egna miniräknare är inte längre tillåtna.\n\nI tentasalarna finns miniräknaren Sagitta scientific calculator.\n\n\n\n\n\n\n\nKlicka på bilden för en större version.\n\n\n\nSå ändrar du decimalnotationen.\nSå beräknar du potenser av talet e, till exempel \\(e^3\\).\nAllt ovan samlat i en PDF, praktisk för utskrift.\nHär finns en komplett manual, för den som är riktigt nyfiken."
-  },
-  {
-    "objectID": "sv/calculator/expnumber.html",
-    "href": "sv/calculator/expnumber.html",
-    "title": "Så beräknar du potenser av talet e",
-    "section": "",
-    "text": "Det finns (minst) två sätt att mata in till exempel \\(e^3\\):\n\n\n\n\n\n\n\nShift + ln, sedan 3\nAlpha + ln, sedan ^, sedan 3\n\n\n\n\nBåda ger \\(e^3\\). Ett vanligt misstag är att trycka Shift + ln, sedan ^, sedan 3. Det är samma sak som att skriva e^^3 och ger Syntax error."
+    "text": "The booklet shows what a good lab report or assignment can look like, and explains how to write one.\n\nBooklet in English (PDF)\nBooklet in Swedish (PDF)\n\n\nContents\n\nAn example of an assignment, with comments\nAn introduction to Quarto and Markdown: formatting text, R code, rendering to PDF, and execution options"
   },
   {
     "objectID": "calculator/decimalnotation.html",
@@ -28,18 +21,18 @@
     "text": "The Sagitta calculator may use scientific notation by default:\n\nsmall numbers such as \\(0.000032\\) are shown as \\(3.2 ^{-05}\\) or \\(3.2e\\text{-}05\\)\nlarge numbers such as \\(12000000\\) are shown as \\(1.2^{07}\\) or \\(1.2e\\text{+}07\\)\n\nIf you prefer to see these numbers written out in full, do the following:\n\n\n\n\n\n\n\nPress the Mode button in the upper right several times until you see the screen below.\n\n\n\n\n\nPress 3 to choose the Norm mode.\nPress 2 to choose Norm 2. This mode switches to scientific notation only for very small and very large numbers."
   },
   {
-    "objectID": "calculator/expnumber.html",
-    "href": "calculator/expnumber.html",
-    "title": "How to compute powers of the number e",
+    "objectID": "sv/index.html",
+    "href": "sv/index.html",
+    "title": "Allmän information för statistikstudenter",
     "section": "",
-    "text": "There are (at least) two ways to enter, for example, \\(e^3\\):\n\n\n\n\n\n\n\nShift + ln, then 3\nAlpha + ln, then ^, then 3\n\n\n\n\nBoth give \\(e^3\\). A common mistake is to press Shift + ln, then ^, then 3. This is the same as typing e^^3 and gives a Syntax error."
+    "text": "Den här sidan samlar allmän information för studenter vid Statistiska institutionen, Stockholms universitet.\n\nMiniräknare i tentasalarna\nHäfte för statistikstudenter\nEn samling datamaterial som används i våra kurser"
   },
   {
-    "objectID": "calculator.html",
-    "href": "calculator.html",
-    "title": "Calculators during exams at SU",
+    "objectID": "sv/calculator/expnumber.html",
+    "href": "sv/calculator/expnumber.html",
+    "title": "Så beräknar du potenser av talet e",
     "section": "",
-    "text": "The only permitted calculators are those provided in the exam rooms. Modern calculators can have internet access and AI features, so personal calculators are no longer allowed.\n\nThe exam rooms provide the Sagitta scientific calculator.\n\n\n\n\n\n\n\nClick the image for a larger version.\n\n\n\nHow to change the decimal notation.\nHow to compute powers of the number e, for example \\(e^3\\).\nAll of the above as a single PDF, handy for printing.\nHere is a complete manual, for the truly curious."
+    "text": "Det finns (minst) två sätt att mata in till exempel \\(e^3\\):\n\n\n\n\n\n\n\nShift + ln, sedan 3\nAlpha + ln, sedan ^, sedan 3\n\n\n\n\nBåda ger \\(e^3\\). Ett vanligt misstag är att trycka Shift + ln, sedan ^, sedan 3. Det är samma sak som att skriva e^^3 och ger Syntax error."
   },
   {
     "objectID": "sv/calculator/decimalnotation.html",
@@ -49,24 +42,31 @@
     "text": "Sagitta-miniräknaren kan som standard visa tal i grundpotensform (vetenskaplig notation):\n\nsmå tal som \\(0.000032\\) visas som \\(3.2 ^{-05}\\) eller \\(3.2e\\text{-}05\\)\nstora tal som \\(12000000\\) visas som \\(1.2^{07}\\) eller \\(1.2e\\text{+}07\\)\n\nOm du hellre vill se talen utskrivna i sin helhet gör du så här:\n\n\n\n\n\n\n\nTryck flera gånger på knappen Mode uppe till höger tills du ser skärmen nedan.\n\n\n\n\n\nTryck 3 för att välja läget Norm.\nTryck 2 för att välja Norm 2. I det här läget används grundpotensform bara för mycket små och mycket stora tal."
   },
   {
-    "objectID": "sv/index.html",
-    "href": "sv/index.html",
-    "title": "Allmän information för statistikstudenter",
+    "objectID": "sv/booklet.html",
+    "href": "sv/booklet.html",
+    "title": "Häfte för statistikstudenter",
     "section": "",
-    "text": "Den här sidan samlar allmän information för studenter vid Statistiska institutionen, Stockholms universitet.\n\nMiniräknare i tentasalarna\nEn samling datamaterial som används i våra kurser"
+    "text": "Häftet visar hur en bra laborationsrapport eller inlämningsuppgift kan se ut och förklarar hur man skriver en sådan.\n\nHäftet på svenska (PDF)\nHäftet på engelska (PDF)\n\n\nInnehåll\n\nEtt exempel på en inlämningsuppgift, med kommentarer\nEn introduktion till Quarto och Markdown: textformatering, R-kod, rendering till PDF och exekveringsalternativ"
   },
   {
-    "objectID": "index.html#general",
-    "href": "index.html#general",
-    "title": "General information for statistics students",
-    "section": "General",
-    "text": "General\n\nCalculators in the exam rooms\nA collection of some datasets used in our courses"
+    "objectID": "sv/calculator.html",
+    "href": "sv/calculator.html",
+    "title": "Miniräknare vid tentamen på SU",
+    "section": "",
+    "text": "De enda tillåtna miniräknarna är de som finns i tentasalarna. Moderna miniräknare kan ha internetuppkoppling och AI-funktioner, så egna miniräknare är inte längre tillåtna.\n\nI tentasalarna finns miniräknaren Sagitta scientific calculator.\n\n\n\n\n\n\n\nKlicka på bilden för en större version.\n\n\n\nSå ändrar du decimalnotationen.\nSå beräknar du potenser av talet e, till exempel \\(e^3\\).\nAllt ovan samlat i en PDF, praktisk för utskrift.\nHär finns en komplett manual, för den som är riktigt nyfiken."
   },
   {
-    "objectID": "index.html#masters-program-in-data-science-statistic-and-decision-analysis",
-    "href": "index.html#masters-program-in-data-science-statistic-and-decision-analysis",
+    "objectID": "calculator/expnumber.html",
+    "href": "calculator/expnumber.html",
+    "title": "How to compute powers of the number e",
+    "section": "",
+    "text": "There are (at least) two ways to enter, for example, \\(e^3\\):\n\n\n\n\n\n\n\nShift + ln, then 3\nAlpha + ln, then ^, then 3\n\n\n\n\nBoth give \\(e^3\\). A common mistake is to press Shift + ln, then ^, then 3. This is the same as typing e^^3 and gives a Syntax error."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
     "title": "General information for statistics students",
-    "section": "Master’s program in Data Science, Statistic and Decision Analysis",
-    "text": "Master’s program in Data Science, Statistic and Decision Analysis\n\nMaster thesis process"
+    "section": "",
+    "text": "This page collects general information for students at the Department of Statistics, Stockholm University.\n\nGeneral\n\nCalculators in the exam rooms\nBooklet for statistics students\nA collection of some datasets used in our courses\n\n\n\nMaster’s program in Data Science, Statistic and Decision Analysis\n\nMaster thesis process"
   }
 ]

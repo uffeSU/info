@@ -7,6 +7,7 @@ This page collects general information for students at the [Department of Statis
 ### General
 
 - [Calculators in the exam rooms](calculator.qmd)
+- [Booklet for statistics students](booklet.qmd)
 - [A collection of some datasets used in our courses](https://github.com/StatisticsSU/SUdatasets)
 
 ### Master's program in Data Science, Statistic and Decision Analysis

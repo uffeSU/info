@@ -1,0 +1,17 @@
+---
+title: "Häfte för statistikstudenter"
+format: html
+editor: visual
+---
+
+Häftet visar hur en bra laborationsrapport eller inlämningsuppgift kan se ut och förklarar hur man skriver en sådan.
+
+-   [Häftet på svenska (PDF)](../booklet/booklet_svenska.pdf)
+
+-   [Häftet på engelska (PDF)](../booklet/booklet_english.pdf)
+
+#### Innehåll
+
+-   Ett exempel på en inlämningsuppgift, med kommentarer
+
+-   En introduktion till Quarto och Markdown: textformatering, R-kod, rendering till PDF och exekveringsalternativ

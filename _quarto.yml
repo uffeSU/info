@@ -16,6 +16,8 @@ website:
         text: Overview
       - href: calculator.qmd
         text: Calculators
+      - href: booklet.qmd
+        text: Booklet
 
   page-footer:
     left:

@@ -1,0 +1,17 @@
+---
+title: "Booklet for statistics students"
+format: html
+editor: visual
+---
+
+The booklet shows what a good lab report or assignment can look like, and explains how to write one.
+
+-   [Booklet in English (PDF)](booklet/booklet_english.pdf)
+
+-   [Booklet in Swedish (PDF)](booklet/booklet_svenska.pdf)
+
+#### Contents
+
+-   An example of an assignment, with comments
+
+-   An introduction to Quarto and Markdown: formatting text, R code, rendering to PDF, and execution options
